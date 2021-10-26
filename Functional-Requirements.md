@@ -4,7 +4,7 @@
    <td><b>Requirements</b></td>
   </tr>
   <tr>
-   <td><a href="#">EZ-1</a></td>
+   <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/1">EZ-1</a></td>
    <td><a href="#">As a user I want to register in the application so I can use it</a></td>
   </tr>
   <tr>
