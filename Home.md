@@ -24,6 +24,6 @@ Just joking :D  (No I'm not)
 
 
 ## Contents:
-* [Functional Requirements](#)
+* [Functional Requirements](https://github.com/mirceaAgapii/ez-shopping/wiki/Functional-Requirements)
 * [Non-functional Requirements](#)
 * [Backlog](#)
