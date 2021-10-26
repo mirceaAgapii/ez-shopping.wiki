@@ -52,3 +52,5 @@
    <td><a href="#">As an administrator I want to have a dashboard to simulate and test different flows</a></td>
   </tr>
 </table>
+
+[Back to Home](https://github.com/mirceaAgapii/ez-shopping/wiki)
