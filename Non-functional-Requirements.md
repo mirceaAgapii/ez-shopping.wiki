@@ -1,3 +1,5 @@
+[<- Back to Home](https://github.com/mirceaAgapii/ez-shopping/wiki)
+
 <table>
   <tr>
    <td><b>Issue</b></td>
