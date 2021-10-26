@@ -24,6 +24,6 @@ Just joking :D  (No I'm not)
 
 
 ## Contents:
-* [Functional Requirments](#)
-* [Non-functional Requirments](#)
+* [Functional Requirements](#)
+* [Non-functional Requirements](#)
 * [Backlog](#)
