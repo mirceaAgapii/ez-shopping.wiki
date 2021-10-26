@@ -1,4 +1,4 @@
-[Back to Home](https://github.com/mirceaAgapii/ez-shopping/wiki)
+[<- Back to Home](https://github.com/mirceaAgapii/ez-shopping/wiki)
 
 <table>
   <tr>
