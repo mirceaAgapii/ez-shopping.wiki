@@ -15,7 +15,7 @@
   </tr>
   <tr>
    <td><a href="#">EZ-3</a></td>
-   <td><a href="#">As a user I want to be save my credential so I don't need to enter them everytime</a></td>
+   <td><a href="#">As a user I want to receive an email in order to confirm my registration</a></td>
   </tr>
   <tr>
    <td><a href="#">EZ-4</a></td>
