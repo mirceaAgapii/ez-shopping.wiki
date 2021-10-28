@@ -6,3 +6,6 @@
 
 ## Layered application architecture
 [![backend-Viewpoint-2.png](https://i.postimg.cc/c45JPwzn/backend-Viewpoint-2.png)](https://postimg.cc/YhYkWGMr)
+
+## Entity relationship diagram
+[![entity-relationship.png](https://i.postimg.cc/gcMFQnVp/entity-relationship.png)](https://postimg.cc/DmbMbfpp)
