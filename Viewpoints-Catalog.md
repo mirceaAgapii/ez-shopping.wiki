@@ -2,7 +2,7 @@
 
 # Functional Viewpoint
 ## Web App Components
-[![sdsss.png](https://i.postimg.cc/gjmcnM3B/sdsss.png)](https://postimg.cc/ygpCGyQF)
+[![front-End-Viewpoint.png](https://i.postimg.cc/d0578Z6N/front-End-Viewpoint.png)](https://postimg.cc/WDJbV3Q0)
 
 ## Layered application architecture
 [![backend-Viewpoint-2.png](https://i.postimg.cc/c45JPwzn/backend-Viewpoint-2.png)](https://postimg.cc/YhYkWGMr)
