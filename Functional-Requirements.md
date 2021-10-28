@@ -47,10 +47,10 @@
   </tr>
   <tr>
    <td><a href="#">EZ-11</a></td>
-   <td><a href="#">AAs a user I want to scan a product in order to check available quantity</a></td>
+   <td><a href="#">As a user I want to scan a product in order to check available quantity</a></td>
   </tr>
   <tr>
    <td><a href="#">EZ-12</a></td>
-   <td><a href="#">As an administrator I want to have a dashboard to simulate and test different flows</a></td>
+   <td><a href="#"></a></td>
   </tr>
 </table>
