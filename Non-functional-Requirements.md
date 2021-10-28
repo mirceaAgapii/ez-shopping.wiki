@@ -15,7 +15,7 @@
   </tr>
   <tr>
    <td><b>NFR-3</b></td>
-   <td><b>The amount of checkout stations should be easy to increase</b></td>
+   <td><b>The application should be scalable</b></td>
   </tr>
   <tr>
    <td><b>NFR-4</b></td>
@@ -43,6 +43,6 @@
   </tr>
   <tr>
    <td><b>NFR-10</b></td>
-   <td><b></b></td>
+   <td><b>Every request should load up to 4 seconds</b></td>
   </tr>
 </table>
