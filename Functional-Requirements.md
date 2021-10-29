@@ -6,15 +6,15 @@
    <td><b>Requirements</b></td>
   </tr>
   <tr>
-   <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/1">EZ-1</a></td>
+   <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/1">EZB-1</a></td>
    <td><a href="https://github.com/mirceaAgapii/ez-shopping/projects/1#card-71628388">As a user I want to register in the application so I can use it</a></td>
   </tr>
   <tr>
-   <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/2">EZ-2</a></td>
+   <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/2">EZB-2</a></td>
    <td><a href="https://github.com/mirceaAgapii/ez-shopping/projects/1#card-71629940">As a user I want to log in the application by providing an username and password so I can use it</a></td>
   </tr>
   <tr>
-   <td><a href="#">EZ-3</a></td>
+   <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/4">EZB-3</a></td>
    <td><a href="#">As a user I want to receive an email in order to confirm my registration</a></td>
   </tr>
   <tr>
