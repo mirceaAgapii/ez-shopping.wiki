@@ -11,7 +11,7 @@
   </tr>
   <tr>
    <td><b>NFR-2</b></td>
-   <td><b>The web app should be responsive</b></td>
+   <td><b>All password should be encrypted</b></td>
   </tr>
   <tr>
    <td><b>NFR-3</b></td>
@@ -26,8 +26,8 @@
    <td><b>The web application should be usable on smartphones too</b></td>
   </tr>
   <tr>
-   <td><b>NFR-6</b></td>
-   <td><b>The web application should load every page without refresh</b></td>
+   <td><b><a href="https://github.com/mirceaAgapii/ez-shopping/issues/7">NFR-6</a></b></td>
+   <td><b><a href="https://github.com/mirceaAgapii/ez-shopping/projects/2#card-71824193">The web application should load every page without refresh</a></b></td>
   </tr>
   <tr>
    <td><b>NFR-7</b></td>
@@ -38,11 +38,11 @@
    <td><b>The system should perform regular backups</b></td>
   </tr>
   <tr>
-   <td><b>NFR-9</b></td>
-   <td><b>The password provided by user at registration should be strong enough</b></td>
+   <td><b><a href="https://github.com/mirceaAgapii/ez-shopping/issues/21">NFR-9</a></b></td>
+   <td><b><a href="https://github.com/mirceaAgapii/ez-shopping/projects/2#card-71846504">The password provided by user at registration should be strong enough</a></b></td>
   </tr>
   <tr>
-   <td><b>NFR-10</b></td>
-   <td><b>Every request should load up to 4 seconds</b></td>
+   <td><b><a href="https://github.com/mirceaAgapii/ez-shopping/issues/1">NFR-10</a></b></td>
+   <td><b><a href="">Every request should load up to 4 seconds</b></td>
   </tr>
 </table>
