@@ -18,3 +18,6 @@
 
 # Deployment viewpoint
 [![deployment-2.png](https://i.postimg.cc/wjmRvtg8/deployment-2.png)](https://postimg.cc/CRwxrxRm)
+
+
+<img src="img/rep.png">
