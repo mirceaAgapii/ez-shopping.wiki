@@ -34,10 +34,6 @@
    <td><a href="https://github.com/mirceaAgapii/ez-shopping/projects/1#card-71824616">As an administrator I want to add, delete, update or view products so I can manage them</a></td>
   </tr>
   <tr>
-   <td><a href="#"></a></td>
-   <td><a href="#">As an administrator I want to add or update an RF tag id manually so I don't need always to use the reader</a></td>
-  </tr>
-  <tr>
    <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/17">EZF-6</a></td>
    <td><a href="https://github.com/mirceaAgapii/ez-shopping/projects/2#card-71825641">As a user I want to create a check-list with products from available ones so I can use it later for shopping</a></td>
   </tr>
