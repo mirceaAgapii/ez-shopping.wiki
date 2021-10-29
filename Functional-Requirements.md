@@ -45,8 +45,8 @@
    <td><a href="https://github.com/mirceaAgapii/ez-shopping/issues/19">EZF-8</a></td>
    <td><a href="https://github.com/mirceaAgapii/ez-shopping/projects/2#card-71826026">As a user I want to scan a product in order to check available quantity</a></td>
   </tr>
-  <tr>
+  <!--tr>
    <td><a href="#"></a></td>
    <td><a href="#"></a></td>
-  </tr>
+  </tr-->
 </table>
