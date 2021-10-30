@@ -5,7 +5,7 @@
 <img src="img/front.png">
 
 ## Layered application architecture
-<img src="img/backend.png">
+<img src="img/back.png">
 
 
 # Non-Functional Viewpoint
