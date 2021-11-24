@@ -42,7 +42,7 @@
    <td><b><a href="https://github.com/mirceaAgapii/ez-shopping/projects/2#card-71846504">The password provided by user at registration should be strong enough</a></b></td>
   </tr>
   <tr>
-   <td><b><a href="https://github.com/mirceaAgapii/ez-shopping/issues/1">NFR-10</a></b></td>
-   <td><b><a href="">Every request should load up to 4 seconds</b></td>
+   <td><b>NFR-10</b></td>
+   <td><b>Every request should load up to 4 seconds</td>
   </tr>
 </table>
