@@ -3,6 +3,7 @@
 * [Non-functional Requirements](https://github.com/mirceaAgapii/ez-shopping/wiki/Non-functional-Requirements)
 * [Backlog](https://github.com/mirceaAgapii/ez-shopping/issues)
 * [Viewpoints Catalog](https://github.com/mirceaAgapii/ez-shopping/wiki/Viewpoints-Catalog)
+* [Database migration](https://github.com/mirceaAgapii/ez-shopping/wiki/Database-migration)
 
 ## Introduction
 My company “EZ-shopping”, is developing a supermarket checkout application to help store owners to cope with the COVID situation by offering their customers the possibility to buy goods on their own without the help of cashiers and consultants.
