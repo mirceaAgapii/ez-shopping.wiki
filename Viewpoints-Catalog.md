@@ -11,9 +11,7 @@
 # Non-Functional Viewpoint
 ## Entity relationship diagram
 <img src="img/entity.png">
-
-
-
+<br><br>
 <img src="img/db.png">
 
 ## Class Repository View
