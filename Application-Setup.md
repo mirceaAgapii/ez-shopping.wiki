@@ -45,3 +45,5 @@ In order to test this application several steps have to be done before:
   <code>mvn spring-boot:run</code>
  </li></ul></li>
 </ul>
+
+Now the application can be accessed on [http://localhost:8080](http://localhost:8080)
