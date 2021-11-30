@@ -5,7 +5,7 @@ In order to test this application several steps have to be done before:
  <li>Create a new user "ez_user" and set the password to "ez_password":<br>
    <ul>
     <li>
-     <code>CREATE USER ez_user WITH PASSWORD "ez_password";
+     <code>CREATE USER ez_user WITH PASSWORD 'ez_password';
      </code>
    </li>
   </ul>
