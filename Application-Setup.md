@@ -1,4 +1,5 @@
 In order to test this application several steps have to be done before:
+### Setup databse
 <ul>
  <li>Install PostgreSQL 12</li>
  <li>Create a new user "ez_user" and set the password to "ez_password":<br>
@@ -10,23 +11,36 @@ In order to test this application several steps have to be done before:
   </ul>
  </li>
 
-<li>  Grant user the superuser right: <br>
-   <ul>
+ <li>  Grant user the superuser right: <br>
+  <ul>
     <li><code>ALTER USER ez_user WITH SUPERUSER;</code>    </li>
+  </ul>
+ </li>
+ <li> Create a new database:<br> 
+  <ul>
+   <li>
+    <code>CREATE DATABASE ezdb;</code>
+   </li>
+  </ul>
+ </li>
 </ul>
-</li>
-<li> Create a new database:<br> 
+
+
+### Building project
+
+
 <ul>
-<li>
-    <code>CREATE DATABASE ezdb;</code></li>
-</ul>
-</li>
 <li>Install Maven</li>
 <li>Execute the following comand for building the project:
  <ul><li>
   <code>mvn clean install</code>
  </li></ul>
 </li>
+</ul>
+
+### Run the application
+
+<ul>
 <li>Execute the following command for runnig the project: <ul><li>
   <code>mvn spring-boot:run</code>
  </li></ul></li>
