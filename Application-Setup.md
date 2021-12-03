@@ -35,6 +35,11 @@ So before running the project we need to define these variables:
 * Variable name:  PSQL_DATASOURCE_URL<br>
   Variable value: jdbc:postgresql://localhost:5432/ezdb
 
+### Set SECRET for Json Web Token generation
+In order to generate a JWT we need to define a secret word that will be used as a reference for encoding and decoding tokens. This one is again stored in the environmental variables and is accessed by its the variable name:
+* Variable name:  SECRET_ALGORITHM<br>
+  Variable value: eatMyShorts (this one can be whatever you want :D)
+
 ### Building project
 
 
