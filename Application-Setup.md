@@ -25,6 +25,15 @@ In order to test this application several steps have to be done before:
  </li>
 </ul>
 
+### Configure environmental variables
+In order to hide some confidential data, the login and password for the database is defined in the environmental variables of the Windows OS.
+So before running the project we need to define these variables:
+* Variable name:  PSQL_DATASOURCE_USERNAME<br>
+  Variable value: ez_user
+* Variable name:  PSQL_DATASOURCE_PASSWORD<br>
+  Variable value: ez_password
+* Variable name:  PSQL_DATASOURCE_URL<br>
+  Variable value: jdbc:postgresql://localhost:5432/ezdb
 
 ### Building project
 
