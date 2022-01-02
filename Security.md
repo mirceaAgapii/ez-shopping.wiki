@@ -9,6 +9,10 @@ At the moment we have just two user roles defined:
 <img src="img/security.png">
 
 ## On the client-side
+
+In order to authenticate a user the Login component was developed:
+<img src="img/login_page.png">
+
 After successful authentication, the client receives the access and refresh tokens. In order to make sure that all requests sent after authentication will have the access token assigned, even after a page refresh, we need to store it in a safe place. For this application was decided to use Web storage(local storage) that will keep the:
 * Access token
 * Refresh token
