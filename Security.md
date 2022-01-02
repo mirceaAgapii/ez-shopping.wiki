@@ -10,8 +10,10 @@ At the moment we have just two user roles defined:
 
 ## On the client-side
 
-In order to authenticate a user the Login component was developed:<br>
+In order to authenticate a user the Login component was developed:
+<br>
 <img src="img/login_page.png">
+<br>
 The user has to provide a valid username and password. In case the user isn't registered, he can do it by pressing the Register button.<br>
 <br>
 After filling the login form with necessary data, a POST request to the login endpoint is sent:
