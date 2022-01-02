@@ -72,7 +72,7 @@ In case you don't have Node.js and Angular CLI installed on your PC follow the n
 4. Using npm we need to install the Angular CLI by running the following command: 
     <br><b>npm install -g @angular/cli</b>
 
-Open the project in an IDE(VSCode, Itellij etc.)
+Open the project in an IDE(VSCode, Itellij etc.)<br>
 In order to load all necessary dependencies run the following command:
 <br> <b>npm install</b><br>
 In order to run the web application execute the following command:
