@@ -13,3 +13,10 @@ After successful authentication, the client receives the access and refresh toke
 * Access token
 * Refresh token
 * User ID
+
+### User rights
+For the moment on the client side I plan to have the following user roles:
+* ADMINISTRATOR - has access to all components of the app(including the Admin page);
+* SUPERVISOR - has access to all components of the app(except the Admin page);
+* CLIENT- can access all features related to viewing account, checkout, checking articles, creating shopping lists;
+* PRICE_CHECK - a special mode that will be used on PCs in store, where customers can check the price and info of an article if they don't have an application on their smartphones;
