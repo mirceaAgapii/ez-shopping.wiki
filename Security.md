@@ -16,10 +16,12 @@ The user has to provide a valid username and password. In case the user isn't re
 <br>
 After filling the login form with necessary data, a POST request to the login endpoint is sent:
 <img src="img/login_req.png">
+<br>
 After successful authentication, the client receives the access and refresh tokens. In order to make sure that all requests sent after authentication will have the access token assigned, even after a page refresh, we need to store it in a safe place. For this application was decided to use Web storage(local storage) that will keep the:
 * Access token
 * Refresh token
 * User ID
+<img src="img/local_storage.png">
 
 ### User rights
 For the moment on the client side I plan to have the following user roles:
