@@ -1,8 +1,8 @@
 <table>
  <thead>
-  <td>Frontend Component</td>
-  <td>Path</td>
-  <td>Backend endpoint</td>
+  <td><strong>Frontend Component</strong></td>
+  <td><strong>Path</strong></td>
+  <td><strong>Backend endpoint</strong></td>
  </thead>
  <tbody>
   <tr>
