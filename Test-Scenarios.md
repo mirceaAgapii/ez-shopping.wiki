@@ -4,6 +4,7 @@
 2. User is asked to enter valid data in registration form and clicks on Register button;
 3. The data is sent to the server for validation;
 4. If data is validated succesfuly, the user is redirected to the Login screen, where he can use his credential to access the application;
+5. A confirmation email is sent to the email address provided at registration;
 
 ## Scenario 2
 ### Registration page: Register a new user with invalid or existing data
