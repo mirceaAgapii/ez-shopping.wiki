@@ -149,7 +149,7 @@
   <tr>
    <td rowspan=5>Change password: user provides a valid password</td>
    <td>On the Main page, user clicks on the Account link;</td>
-   <td><img src="img/main.png"></td>
+   <td><img src="img/main_acc.png"></td>
    <td></td>
   </tr>  
   <tr>
@@ -191,7 +191,7 @@
   <tr>
    <td rowspan=5>Change password: user provides an invalid password</td>
    <td>On the Main page, user clicks on the Account link;</td>
-   <td><img src="img/main.png"></td>
+   <td><img src="img/main_acc.png"></td>
    <td></td>
   </tr>  
   <tr>
