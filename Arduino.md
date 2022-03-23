@@ -1,5 +1,5 @@
 The IoT part in this project plays an important role, as most of the logic uses data received from Arduino.
-For this project, I choose ESP32 because it has an integrated Wi-Fi module which will permit to send REST requests to backend.
+For this project, I choose ESP32 because it has an integrated Wi-Fi module which will allow sending REST requests to the backend.
 <img src="img/esp32_p.png">
 
 The main purpose of the Arduino is to gather data from sensors:
